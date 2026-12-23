@@ -46,6 +46,6 @@ Node * searsh(string name){}//jaber
 void shw(){}//raad
 
 int main() {
-    
+    //gubran alamri 
     return 0;
 }
